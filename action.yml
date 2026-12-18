@@ -22,5 +22,5 @@ outputs:
   deployment_output:
     description: "The output from deployed instance"
 runs:
-  using: "node16"
+  using: "node24"
   main: "dist/index.js"

@@ -87,10 +87,11 @@ const deploy = async () => {
 			}
 		}
 	} catch (e) {
-		core.error("Master failure");
-		console.log(e);
-
-		core.setFailed(`Deployment failed with error: ${e}`);
+		// Show what the API said (e.g. "Could not deploy instance: ..."), not just "status code 400".
+		const apiMessage = e.response?.data?.message;
+		core.setFailed(
+			`Deployment failed: ${apiMessage ? `${apiMessage} (HTTP ${e.response.status})` : e}`
+		);
 	}
 };
 
