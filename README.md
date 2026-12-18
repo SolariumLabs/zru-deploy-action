@@ -47,7 +47,7 @@ deploy-zru:
   steps:
     - name: Deploy
       id: zrudeploy
-      uses: zerorampup/zru-deploy-action@main
+      uses: SolariumLabs/zru-deploy-action@main
       with:
         api_key: QWETQEJfajfhaRQWIURYQUWajfakjsfh
         solution_id: 1
