@@ -1,12 +1,13 @@
 name: "ZRU Deploy Action"
-description: "Deploys instances via the ZRU API"
+description: "Deploys instances via the Solarium customer API (quote, then deploy)"
 inputs:
   api_key:
     description: "Authorization API KEY"
     required: true
   solution_id:
-    description: "ID of the solution to deploy"
-    required: true
+    description: "Only needed to create an instance that does not exist yet. An existing instance (by parameters.name) keeps its own solution."
+    required: false
+    default: "0"
   parameters:
     description: "Deployment parameters eg. Instance name"
     required: true
