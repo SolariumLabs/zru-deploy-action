@@ -1,0 +1,23 @@
+action.yml
+  s_fb8f2474523980::t_f2a86d448d961e 2,8-10
+dist/index.js
+  s_fb8f2474523980::t_8dd4b440b5033a 42650-42651,42654-42656,42660-42664,42667-42676,42678-42689,42691-42699,42701-42707,42709-42713,42716
+index.js
+  s_fb8f2474523980::t_046baf87144abd 4-5,8-10,14-18,21,23-30,32-43,45-53,55-61,63-67,70
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3e10cbad32af7ea9660a012d3bdd3ae9063119a6",
+  "prompts": {},
+  "sessions": {
+    "s_fb8f2474523980": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_fb8f2474523980",
+        "model": "unknown"
+      },
+      "human_author": "Taylor Christie <taylor.christie@li.me>"
+    }
+  }
+}
